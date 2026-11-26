@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme { --font-sans: "Segoe UI", Inter, system-ui, -apple-system, sans-serif; }
+:root { font-family: var(--font-sans); color-scheme: dark; color: #edf0f5; background: #0d0f12; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+a, button { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid #60a5fa; outline-offset: 5px; }
+.page-width { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.primary-button, .small-button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; border-radius: 8px; font-size: 14px; font-weight: 500; transition: background .18s, transform .18s; }
+.primary-button { background: #2563eb; color: white; padding: 14px 20px; }
+.primary-button:hover { background: #1d4ed8; transform: translateY(-1px); }
+.small-button { padding: 9px 13px; background: #1b1e25; border: 1px solid #30343e; }
+.small-button:hover { background: #272c36; }
+.demo-shell { overflow: hidden; border: 1px solid #30343e; border-radius: 16px; background: #111; box-shadow: 0 24px 65px -30px #000b;  }
+.skip-link { position: fixed; top: -80px; left: 20px; z-index: 10; padding: 12px; background: #1b1e25; }
+.skip-link:focus { top: 12px; }
+@media (max-width: 640px) { .page-width { width: calc(100% - 36px); } .nav-source { display: none; } .demo-shell { transform: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
